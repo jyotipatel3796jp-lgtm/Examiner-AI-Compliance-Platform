@@ -72,7 +72,7 @@ The prototype uses synthetic datasets representing:
 - Compliance control catalogue
 - Compliance policies
 
-No real customer banking data is required.
+
 
 ## Compliance Control Framework
 
